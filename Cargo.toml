@@ -14,9 +14,9 @@ repository = "https://github.com/CheeksTheGeek/carcilator"
 authors = ["Chaitanya Sharma"]
 
 [workspace.dependencies]
-sv-lang = { git = "file:///root/lab/slang", rev = "b7f0424fe" }
-sv-lang-sys = { git = "file:///root/lab/slang", rev = "b7f0424fe" }
-sv-lang-kinds = { git = "file:///root/lab/slang", rev = "b7f0424fe" }
+sv-lang = { git = "https://github.com/urbanij/slang", rev = "b7f0424fe99c4a3aa518b9cc97180f19420042f1" }
+sv-lang-sys = { git = "https://github.com/urbanij/slang", rev = "b7f0424fe99c4a3aa518b9cc97180f19420042f1" }
+sv-lang-kinds = { git = "https://github.com/urbanij/slang", rev = "b7f0424fe99c4a3aa518b9cc97180f19420042f1" }
 carc-ir = { path = "crates/carc-ir" }
 carc-analyze = { path = "crates/carc-analyze" }
 carc-schedule = { path = "crates/carc-schedule" }
